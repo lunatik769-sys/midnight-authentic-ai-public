@@ -1,0 +1,13 @@
+interface:
+  display_name: MIDNIGHT Authentic AI Public
+  short_description: Collaborazione AI autentica
+  default_prompt: Usa MIDNIGHT Authentic AI Public per lavorare con me su questo obiettivo.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
